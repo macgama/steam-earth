@@ -27,6 +27,7 @@ Tout passe par un seul point d'entrée : `GraphicsQuality` (`scripts/Graphics/Gr
 | Sol des villes : jardins (herbe) et pavés/gravier en taches au lieu d'un gris uni | oui | oui | oui | oui |
 | Mémoire des données de relief (`TerrainDataMb` : swissALTI3D, Copernicus, WorldCover) | 384 Mo | 512 Mo | 768 Mo | 1 Go |
 | Bâtiments affichés jusqu'à | 10 km | 20 km | 40 km | 60 km |
+| Façades et toits (`BuildingDetail`, 0–3, voir [MATERIAUX_BATIMENTS.md](MATERIAUX_BATIMENTS.md)) | motifs simples | + bruit, volets, balcons | + relief des joints, salissures | + relief fin, coulures, mousse |
 | Vrais bâtiments suisses swissBUILDINGS3D (`RealBuildingsDistance`), génériques au-delà | 1,5 km | 4 km | 10 km | 60 km |
 | Intérieurs des bâtiments (`InteriorRadius` / `InteriorMax`) | 25 m / 6 | 45 m / 12 | 80 m / 24 | 140 m / 40 |
 | Mobilier (`FurnitureDetail`, 0–3) / étages meublés (`InteriorFloorSpan`) | 0 / le sien | 1 / ± 1 | 2 / ± 1 | 3 / ± 2 |
